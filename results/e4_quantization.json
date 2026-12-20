@@ -1,0 +1,269 @@
+{
+  "ChinaJobs-2026-1M": {
+    "8B": {
+      "PC-RVQ": {
+        "mse": 0.00032089583692140877,
+        "recall10_raw": 0.30260000000000004,
+        "recall10_rerank100": 0.7096,
+        "bytes_per_vec": 8
+      },
+      "RVQ_noFiLM": {
+        "mse": 0.0004353317490313202,
+        "recall10_raw": 0.22219999999999998,
+        "bytes_per_vec": 8
+      },
+      "FAISS-PQ": {
+        "mse": 0.0005253473063930869,
+        "recall10_raw": 0.11460000000000001,
+        "recall10_rerank100": 0.35719999999999996,
+        "bytes_per_vec": 8
+      },
+      "FAISS-OPQ": {
+        "mse": 0.00035546551225706935,
+        "recall10_raw": 0.2988,
+        "recall10_rerank100": 0.6948000000000001,
+        "bytes_per_vec": 8
+      },
+      "SQ8_ref": {
+        "recall10_raw": 0.9892000000000001,
+        "bytes_per_vec": 512
+      }
+    },
+    "16B": {
+      "PC-RVQ": {
+        "mse": 0.00024773983750492334,
+        "recall10_raw": 0.4106,
+        "recall10_rerank100": 0.8482000000000001,
+        "bytes_per_vec": 16
+      },
+      "RVQ_noFiLM": {
+        "mse": 0.00041580048855394125,
+        "recall10_raw": 0.30160000000000003,
+        "bytes_per_vec": 16
+      },
+      "FAISS-PQ": {
+        "mse": 0.00048279023030772805,
+        "recall10_raw": 0.22360000000000002,
+        "recall10_rerank100": 0.5772,
+        "bytes_per_vec": 16
+      },
+      "FAISS-OPQ": {
+        "mse": 0.00028974522138014436,
+        "recall10_raw": 0.377,
+        "recall10_rerank100": 0.8,
+        "bytes_per_vec": 16
+      },
+      "SQ8_ref": {
+        "recall10_raw": 0.9892000000000001,
+        "bytes_per_vec": 512
+      }
+    },
+    "32B": {
+      "PC-RVQ": {
+        "mse": 0.00014819494390394539,
+        "recall10_raw": 0.6003999999999999,
+        "recall10_rerank100": 0.966,
+        "bytes_per_vec": 32
+      },
+      "RVQ_noFiLM": {
+        "mse": 0.0004006613162346184,
+        "recall10_raw": 0.4016,
+        "bytes_per_vec": 32
+      },
+      "FAISS-PQ": {
+        "mse": 0.0003911827807314694,
+        "recall10_raw": 0.3978,
+        "recall10_rerank100": 0.8356,
+        "bytes_per_vec": 32
+      },
+      "FAISS-OPQ": {
+        "mse": 0.00019001064356416464,
+        "recall10_raw": 0.5354,
+        "recall10_rerank100": 0.9498000000000002,
+        "bytes_per_vec": 32
+      },
+      "SQ8_ref": {
+        "recall10_raw": 0.9892000000000001,
+        "bytes_per_vec": 512
+      }
+    }
+  },
+  "Overture-Places-2026-1M": {
+    "8B": {
+      "PC-RVQ": {
+        "mse": 0.00020214589312672615,
+        "recall10_raw": 0.22960000000000003,
+        "recall10_rerank100": 0.6688,
+        "bytes_per_vec": 8
+      },
+      "RVQ_noFiLM": {
+        "mse": 0.00023900407541077584,
+        "recall10_raw": 0.138,
+        "bytes_per_vec": 8
+      },
+      "FAISS-PQ": {
+        "mse": 0.0002736944588832557,
+        "recall10_raw": 0.039400000000000004,
+        "recall10_rerank100": 0.2462,
+        "bytes_per_vec": 8
+      },
+      "FAISS-OPQ": {
+        "mse": 0.0002245025971205905,
+        "recall10_raw": 0.17660000000000003,
+        "recall10_rerank100": 0.5878,
+        "bytes_per_vec": 8
+      },
+      "SQ8_ref": {
+        "recall10_raw": 0.9795999999999999,
+        "bytes_per_vec": 384
+      }
+    },
+    "16B": {
+      "PC-RVQ": {
+        "mse": 0.00017191666120197624,
+        "recall10_raw": 0.30960000000000004,
+        "recall10_rerank100": 0.7592000000000001,
+        "bytes_per_vec": 16
+      },
+      "RVQ_noFiLM": {
+        "mse": 0.00022158837236929685,
+        "recall10_raw": 0.1608,
+        "bytes_per_vec": 16
+      },
+      "FAISS-PQ": {
+        "mse": 0.0002489581529516727,
+        "recall10_raw": 0.08120000000000001,
+        "recall10_rerank100": 0.3388,
+        "bytes_per_vec": 16
+      },
+      "FAISS-OPQ": {
+        "mse": 0.0001888918486656621,
+        "recall10_raw": 0.27,
+        "recall10_rerank100": 0.7328000000000001,
+        "bytes_per_vec": 16
+      },
+      "SQ8_ref": {
+        "recall10_raw": 0.9795999999999999,
+        "bytes_per_vec": 384
+      }
+    },
+    "32B": {
+      "PC-RVQ": {
+        "mse": 0.00011421553790569305,
+        "recall10_raw": 0.43760000000000004,
+        "recall10_rerank100": 0.907,
+        "bytes_per_vec": 32
+      },
+      "RVQ_noFiLM": {
+        "mse": 0.00019192358013242483,
+        "recall10_raw": 0.187,
+        "bytes_per_vec": 32
+      },
+      "FAISS-PQ": {
+        "mse": 0.00018640203052200377,
+        "recall10_raw": 0.1884,
+        "recall10_rerank100": 0.565,
+        "bytes_per_vec": 32
+      },
+      "FAISS-OPQ": {
+        "mse": 0.0001378562010359019,
+        "recall10_raw": 0.40779999999999994,
+        "recall10_rerank100": 0.8676,
+        "bytes_per_vec": 32
+      },
+      "SQ8_ref": {
+        "recall10_raw": 0.9795999999999999,
+        "bytes_per_vec": 384
+      }
+    }
+  },
+  "SIFT1M-GeoCorr": {
+    "8B": {
+      "PC-RVQ": {
+        "mse": 0.0007157198851928115,
+        "recall10_raw": 0.15519999999999998,
+        "recall10_rerank100": 0.4912,
+        "bytes_per_vec": 8
+      },
+      "RVQ_noFiLM": {
+        "mse": 0.0007216021767817438,
+        "recall10_raw": 0.1374,
+        "bytes_per_vec": 8
+      },
+      "FAISS-PQ": {
+        "mse": 0.00070428621256724,
+        "recall10_raw": 0.13660000000000003,
+        "recall10_rerank100": 0.44339999999999996,
+        "bytes_per_vec": 8
+      },
+      "FAISS-OPQ": {
+        "mse": 0.000884014880284667,
+        "recall10_raw": 0.1372,
+        "recall10_rerank100": 0.47320000000000007,
+        "bytes_per_vec": 8
+      },
+      "SQ8_ref": {
+        "recall10_raw": 0.9744,
+        "bytes_per_vec": 128
+      }
+    },
+    "16B": {
+      "PC-RVQ": {
+        "mse": 0.0003727453586179763,
+        "recall10_raw": 0.29860000000000003,
+        "recall10_rerank100": 0.7686000000000001,
+        "bytes_per_vec": 16
+      },
+      "RVQ_noFiLM": {
+        "mse": 0.00032350627589039505,
+        "recall10_raw": 0.28179999999999994,
+        "bytes_per_vec": 16
+      },
+      "FAISS-PQ": {
+        "mse": 0.0003172736905980855,
+        "recall10_raw": 0.2866,
+        "recall10_rerank100": 0.7345999999999999,
+        "bytes_per_vec": 16
+      },
+      "FAISS-OPQ": {
+        "mse": 0.0005477582453750074,
+        "recall10_raw": 0.24520000000000003,
+        "recall10_rerank100": 0.6686000000000001,
+        "bytes_per_vec": 16
+      },
+      "SQ8_ref": {
+        "recall10_raw": 0.9744,
+        "bytes_per_vec": 128
+      }
+    },
+    "32B": {
+      "PC-RVQ": {
+        "mse": 0.00012247235281392932,
+        "recall10_raw": 0.5805999999999999,
+        "recall10_rerank100": 0.986,
+        "bytes_per_vec": 32
+      },
+      "RVQ_noFiLM": {
+        "mse": 0.00012326095020398498,
+        "recall10_raw": 0.4574,
+        "bytes_per_vec": 32
+      },
+      "FAISS-PQ": {
+        "mse": 0.00012038916611345485,
+        "recall10_raw": 0.457,
+        "recall10_rerank100": 0.9242,
+        "bytes_per_vec": 32
+      },
+      "FAISS-OPQ": {
+        "mse": 0.0002623422769829631,
+        "recall10_raw": 0.4166,
+        "recall10_rerank100": 0.9002,
+        "bytes_per_vec": 32
+      },
+      "SQ8_ref": {
+        "recall10_raw": 0.9744,
+        "bytes_per_vec": 128
+      }
+    }
+  }
+}

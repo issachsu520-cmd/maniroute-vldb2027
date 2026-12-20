@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.ipynb_checkpoints/
+cache/
+local_data/
+*.npy
+*.npz
+*.parquet
+*.u8bin
+*.spmat
+*.log
